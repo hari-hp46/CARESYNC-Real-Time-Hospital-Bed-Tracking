@@ -86,13 +86,13 @@ To reduce emergency response time by helping ambulance drivers instantly identif
 
 ## 👨‍💻 Developed By
 
-**Hariprasanth M.D**
+**Hariprasanth.D**
 
-📧 Email: your-email@example.com
+📧 Email: hariprasanthdk@gmail.com.com
 
-🔗 LinkedIn: https://linkedin.com/in/your-profile
+🔗 LinkedIn: https://linkedin.com/in/hariprasanth-d-cse
 
-💻 GitHub: https://github.com/your-username
+💻 GitHub: https://github.com/hari-hp46
 
 ---
 
