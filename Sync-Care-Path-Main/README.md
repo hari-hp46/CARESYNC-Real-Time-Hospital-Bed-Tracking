@@ -1,109 +1,73 @@
-# 🚑 Sync-Care-Path-Main
+# Welcome to your Lovable project
 
-> 🏥 A Smart Healthcare Management System for Real-Time Hospital Bed & ICU Availability Tracking.
+## Project info
 
----
+**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
 
-## 🌟 Overview
+## How can I edit this code?
 
-**Sync-Care-Path-Main** is an intelligent healthcare platform designed to streamline emergency medical services by connecting ambulance drivers with nearby hospitals that have available beds and ICU facilities. The system enables faster decision-making through live hospital updates, interactive maps, and a user-friendly interface.
+There are several ways of editing your application.
 
----
+**Use Lovable**
 
-## ✨ Key Features
+Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
 
-- 🚑 Real-Time Hospital Bed Availability
-- 🏥 ICU Bed Availability Monitoring
-- 📍 Google Maps Integration
-- 🧭 Smart Hospital Recommendation
-- 👨‍⚕️ Hospital Dashboard
-- 🚨 Ambulance Driver Dashboard
-- 📊 Live Data Updates
-- 🔐 Secure Authentication & Role-Based Access
-- 📱 Responsive User Interface
+Changes made via Lovable will be committed automatically to this repo.
 
----
+**Use your preferred IDE**
 
-## 📂 Project Structure
+If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
-```
-Sync-Care-Path-Main/
-│── src/
-│── public/
-│── assets/
-│── components/
-│── pages/
-│── services/
-│── firebase/
-│── package.json
-│── README.md
+The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+
+Follow these steps:
+
+```sh
+# Step 1: Clone the repository using the project's Git URL.
+git clone <YOUR_GIT_URL>
+
+# Step 2: Navigate to the project directory.
+cd <YOUR_PROJECT_NAME>
+
+# Step 3: Install the necessary dependencies.
+npm i
+
+# Step 4: Start the development server with auto-reloading and an instant preview.
+npm run dev
 ```
 
----
+**Edit a file directly in GitHub**
 
-## 🛠️ Tech Stack
+- Navigate to the desired file(s).
+- Click the "Edit" button (pencil icon) at the top right of the file view.
+- Make your changes and commit the changes.
 
-- ⚛️ React
-- 🔥 Firebase
-- 🗺️ Google Maps API
-- 💻 JavaScript
-- 🎨 HTML5 & CSS3
-- ⚡ Vite
+**Use GitHub Codespaces**
 
----
+- Navigate to the main page of your repository.
+- Click on the "Code" button (green button) near the top right.
+- Select the "Codespaces" tab.
+- Click on "New codespace" to launch a new Codespace environment.
+- Edit files directly within the Codespace and commit and push your changes once you're done.
 
-## 🚀 Workflow
+## What technologies are used for this project?
 
-```
-🚑 Emergency Request
-        │
-        ▼
-📍 Find Nearby Hospitals
-        │
-        ▼
-🛏️ Check Bed & ICU Availability
-        │
-        ▼
-🏥 Recommend Best Hospital
-        │
-        ▼
-✅ Confirm Admission
-        │
-        ▼
-📊 Live Status Update
-```
+This project is built with:
 
----
+- Vite
+- TypeScript
+- React
+- shadcn-ui
+- Tailwind CSS
 
-## 🎯 Objectives
+## How can I deploy this project?
 
-- ⏱️ Reduce emergency response time.
-- 🏥 Improve hospital resource utilization.
-- 🚑 Help ambulance drivers locate available hospitals instantly.
-- 📊 Provide accurate real-time hospital information.
+Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
 
----
+## Can I connect a custom domain to my Lovable project?
 
-## 🔮 Future Enhancements
+Yes, you can!
 
-- 🤖 AI-Based Hospital Recommendation
-- 📡 Live Ambulance GPS Tracking
-- 🔔 Emergency Notifications
-- 📱 Android & iOS Mobile App
-- 📈 Healthcare Analytics Dashboard
+To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
----
-
-## 👨‍💻 Developed By
-
-**Hariprasanth M.D**
-
-💻 Passionate about Data Analytics, AI & Full Stack Development.
-
----
-
-## ⭐ Support
-
-If you found this project useful, please consider giving it a **⭐ Star** on GitHub.
-
-**❤️ Sync-Care-Path-Main – Connecting Care, Saving Lives.**
+Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
